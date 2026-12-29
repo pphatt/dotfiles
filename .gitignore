@@ -30,3 +30,6 @@
 
 # Unignore powershell files inside .config
 !/.config/powershell
+
+# Unignore ubuntu files inside .config
+!/.config/ubuntu
